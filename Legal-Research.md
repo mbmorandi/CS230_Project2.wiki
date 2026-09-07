@@ -51,3 +51,32 @@ Document Title: PDF of the Supreme Court decision.
 Document Source: https://w2.eff.org/IP/P2P/MGM_v_Grokster/04-480.pdf.  
 Date: June 27 2005.  
 Decision: Vacated the Ninth Circuit judgment and remanded the case; recognized inducement liability.   
+
+## Brief Summary
+
+- Mgm studios (and others) sued grokster and streamcast for copy right infringement. 
+- district court -> contributory infringement(helping someone else infringe) - No -> vicarious infringement(financially benefits and supervises) - No
+- the decentralized software design and prior sony case protected grokster and streamcast from libaility
+- MGM motion denied
+
+- MGM took the case to the ninth district
+- contributory infringement? - No, vicarious infringement - No
+- Ninth district comes to same conclusion as the district court
+
+- MGM takes the case to the supreme court
+- supreme court takes a closer look at Sony case
+- determines that this case does not cover grokster and streamcast because: 
+- while there are legal uses for p2p software, grokster and streamcast were actively encouraging people to misuse it
+- Evidence for encouraged misuse:
+1. advertised to former napster users
+2. financially benefited from illegal use
+3. aware of infringement, neither company sought to address the issue
+
+- Supreme court vacated (nullified lower court rulings) and remanded (sent back to lower court) with the newly established **inducement rule** (a company that encourages copyrighting is liable for infringement)
+- After the supreme court sent the case back, Grokster settled before the case returned to the district court. Streamcast, on the other hand, did not settle, and under the inducement rule, lost to MGM studios at the district level. 
+
+
+
+
+
+
