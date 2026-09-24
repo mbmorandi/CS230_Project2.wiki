@@ -7,7 +7,7 @@ Information to include for each source:
     Link
     Intended Use
 
-Misha's Research Sources:
+Misha's Ethical Research Sources:
 
 [1] Author: Pamela Samuelson  
     Title: Three Reactions to MGM v. Grokster   
