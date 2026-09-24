@@ -33,7 +33,7 @@ Misha's Research Sources:
     Publisher: ONU Journals and Publications at DigitalCommons@ONU    
     Intended Use: copyright is not automatically moral and can become unethical when it restricts public access, creativity, education, or fair use.   
     Link: https://digitalcommons.onu.edu/cgi/viewcontent.cgi?article=1110&context=onu_law_review.  
-    Ethical Question: are copyright laws ethical? Should companies have different levels of responsibility based on the crime that is committed?
+    Ethical Question: are copyright laws ethical? Should companies have different levels of responsibility depending on the unlawful or harmful activity facilitated by their technology
     ACM: Not applicable
 
 [4] Author: Wendy J. Gordon    
